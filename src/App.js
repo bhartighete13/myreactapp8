@@ -28,35 +28,35 @@ import { Dashboard } from './Router/Dashboard';
 import { Hero } from './Hero';
 import ErrorBoundary from './ErrorBoundary';
 import { ProtectedRoute } from './Router/ProtectedRoute';
+import { HashRouter } from 'react-router-dom';
 function App() {
   var[user,setUser]=useState({fname:"",mail:""});
   return (
     <div>
-      <BrowserRouter>
-      <Routes>
+  {/* <HashRouter> */}
+      {/* <Routes> */}
         {/* <Route path='/' element={<h1>This is Home Component</h1>}/>
         <Route path='/about' element={<h1>This is About Component</h1>} />
         <Route path='/contact' element={<h1>This is Contact Component</h1>} /> */}
-        <Route path='/' element={<Main/>} >
+        {/* <Route path='/' element={<Main/>} >
             <Route path='/home' element={<Home/>} />
             <Route path='/about' element={<About/>} />
             <Route path='/products' element={<Products/>} />
             <Route path='/products/:productId' element={<SingleProduct/>} />
             <Route path='/login' element={<Login setUser={setUser}/>} />
-            <Route path='/dashboard' 
-            element={<ProtectedRoute user={user}><Dashboard user={user}/></ProtectedRoute>} />
+            <Route path='/dashboard' element={<ProtectedRoute user={user}><Dashboard user={user}/></ProtectedRoute>} />
         </Route>
 
-      </Routes>
-      </BrowserRouter>
+      </Routes> */}
+      {/* </HashRouter> */}
     {/* <h1>Welcome to rect class</h1> */}
     {/* <h2>Hello world</h2> */}
     {/* <Greet/> */}
     {/* <Greeting></Greeting> */}
     {/* <Greeting2></Greeting2> */}
     {/* <BookList></BookList> */}
-    {/* <BookList2></BookList2>
-     */}
+    { <BookList2></BookList2> }
+     
      {/* <BookList3></BookList3> */}
      {/* <BookList4></BookList4> */}
      {/* <UseStateData01></UseStateData01> */}
@@ -72,7 +72,7 @@ function App() {
      {/* <ContextBook></ContextBook> */}
      {/* <Hero heroname={"Batman"}/> */}
           {/* <Hero heroname={"Joker"}/> */}
-          <ErrorBoundary> <Hero heroname={"Superman"}/></ErrorBoundary>
+          {/* <ErrorBoundary> <Hero heroname={"Superman"}/></ErrorBoundary> */}
     </div>
   );
 }
